@@ -144,6 +144,14 @@ const EXTRA_PROVIDER_REGISTRY: ModelProviderRegistryEntry[] = [
     npm: "ollama-ai-provider-v2",
     doc: "https://ollama.com",
   },
+  {
+    id: "embercloud",
+    name: "EmberCloud",
+    npm: "@ai-sdk/openai-compatible",
+    api: "https://api.embercloud.ai/v1",
+    env: ["EMBERCLOUD_API_KEY"],
+    doc: "https://embercloud.ai",
+  },
 ];
 
 const STATIC_PROVIDER_REGISTRY = [
